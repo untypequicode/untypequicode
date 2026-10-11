@@ -1,17 +1,17 @@
 # Ethan Facca
 
-**Optimisation & IA** · Master ROAD, CMI OSIA parcours Optimisation · Université de Bordeaux
+**Optimisation & IA** · CMI OSIA parcours Optimisation (Master ROAD) · Université de Bordeaux
 
 ---
 
 `01` **Profil**
 
-Étudiant en Master ROAD (CMI OSIA, parcours Optimisation) à l'Université de Bordeaux, avec une année de mobilité à l'Université Laval (Québec).
+Étudiant-entrepreneur en CMI OSIA, parcours Optimisation (Master ROAD), à l'Université de Bordeaux, avec une année de mobilité à l'Université Laval (Québec).
 Je modélise et résous des problèmes d'optimisation (programmation par contraintes, heuristiques) et j'applique l'apprentissage automatique.
 
 `02` **Studio**
 
-Fondateur d'[untypequicode](https://untypequicode.fr), studio de développement web éco-conçu : des sites sobres, rapides et légers, pensés pour consommer le moins possible.
+Fondateur d'[untypequicode](https://untypequicode.fr), studio de développement web durable et éthique : des sites éco-conçus, sobres, rapides et légers.
 
 `03` **Outils**
 
