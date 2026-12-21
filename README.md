@@ -11,30 +11,20 @@ Je modélise et résous des problèmes d'optimisation (programmation par contrai
 
 `02` **Studio**
 
-Fondateur d'[untypequicode](https://untypequicode.fr), studio de développement web durable et éthique : des sites éco-conçus, sobres, rapides et légers.
+Fondateur d'[untypequicode](https://untypequicode.fr), studio de développement web durable et éthique : des sites éco-conçus, sobres, rapides et légers, et des outils d'automatisation sur mesure.
 
 `03` **Outils**
 
-- `Optimisation & IA` MiniZinc, OR-Tools, scikit-learn, NumPy
-- `Langages` Python, C++, C, JavaScript
+- `Optimisation & IA` MiniZinc, OR-Tools, scikit-learn, PyTorch
+- `Langages` Python, Rust, C++, C, TypeScript
 - `Web` Nuxt, Vue.js, Qwik, Tailwind CSS · Écoconception
-- `Systèmes & outils` Linux, Docker, Git, LaTeX
+- `Systèmes & outils` Linux (NixOS), Docker, Git, LaTeX
 
 `04` **Activité**
 
 <p>
-  <a href="https://github.com/untypequicode">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api?username=untypequicode&show_icons=true&include_all_commits=true&count_private=true&locale=fr&hide_border=true&border_radius=0&bg_color=0d1117&title_color=f2f2f2&text_color=9a9a9a&icon_color=e8402a&hide_rank=true">
-      <img alt="Statistiques GitHub" src="https://github-readme-stats.vercel.app/api?username=untypequicode&show_icons=true&include_all_commits=true&count_private=true&locale=fr&hide_border=true&border_radius=0&bg_color=ffffff&title_color=111111&text_color=555555&icon_color=e8402a&hide_rank=true">
-    </picture>
-  </a>
-  <a href="https://github.com/untypequicode?tab=repositories">
-    <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://github-readme-stats.vercel.app/api/top-langs/?username=untypequicode&layout=compact&langs_count=8&locale=fr&hide_border=true&border_radius=0&bg_color=0d1117&title_color=f2f2f2&text_color=9a9a9a">
-      <img alt="Langages les plus utilisés" src="https://github-readme-stats.vercel.app/api/top-langs/?username=untypequicode&layout=compact&langs_count=8&locale=fr&hide_border=true&border_radius=0&bg_color=ffffff&title_color=111111&text_color=555555">
-    </picture>
-  </a>
+  <a href="https://github.com/untypequicode"><img alt="Activité dans mes dépôts publics" src="https://raw.githubusercontent.com/untypequicode/untypequicode/output/stats.svg" width="400"></a>
+  <a href="https://github.com/untypequicode?tab=repositories"><img alt="Langages que j'écris moi-même" src="https://raw.githubusercontent.com/untypequicode/untypequicode/output/langs.svg" width="400"></a>
 </p>
 
 `05` **Contact**
