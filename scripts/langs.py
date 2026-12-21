@@ -168,7 +168,7 @@ def number(n):
 
 
 def stats_card(commits, lines, repos, height=250):
-    rows = [("Commits sans IA", number(commits), INK),
+    rows = [("Commits", number(commits), INK),
             ("Lignes de code écrites", number(lines), ACCENT),
             ("Dépôts publics", str(repos), INK)]
     step = (height - 52) / len(rows)
@@ -199,7 +199,7 @@ def langs_card(langs, top=7, height=250):
         body += (f'<text x="20" y="{mid + 5:.1f}" class="sans" font-size="15">{escape(lang)}</text>\n'
                  f'<rect x="150" y="{mid - 3:.1f}" width="{bar:.1f}" height="6" fill="{ACCENT if i == 0 else INK}"/>\n'
                  f'<text x="380" y="{mid + 4:.1f}" class="mono" text-anchor="end">{100 * n / total:.1f} %</text>\n')
-    return card(height, "Langages", "Écrits sans IA", body)
+    return card(height, "Langages", "Écrits par moi", body)
 
 
 def main():
