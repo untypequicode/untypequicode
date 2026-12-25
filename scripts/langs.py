@@ -39,8 +39,8 @@ SKIP_REPOS = {f"{USER}/{USER}"}
 # Un commit est exclu s'il porte la signature de Claude Code, ainsi que tous les commits
 # suivants du même dépôt : une fois l'agent arrivé, il n'est plus toujours cité.
 AI_PATTERN = re.compile(r"co-authored-by:.*(claude|anthropic)|generated with \[?claude|noreply@anthropic\.com", re.I)
-# Dépôts écrits avec un agent dès le départ : exclus en entier.
-AGENT_REPOS = {f"{USER}/looty", f"{USER}/nixos-flakes"}
+# Dépôts écrits avec une IA dès le départ, même sans signature dans les commits : exclus en entier.
+AGENT_REPOS = {f"{USER}/looty", f"{USER}/nixos-flakes", f"{USER}/celcat-ics", f"{USER}/swiss-curriculum-vitae"}
 
 # Au-delà, un fichier ajouté d'un coup est jugé copié ou généré.
 MAX_LINES_PER_FILE_COMMIT = 2000
