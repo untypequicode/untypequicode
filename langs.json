@@ -1,0 +1,153 @@
+{
+  "commits": 1205,
+  "commits_agent_exclus": 771,
+  "lignes": 61271,
+  "langages": {
+    "C++": 28040,
+    "Python": 17267,
+    "MiniZinc": 4568,
+    "CSS": 3179,
+    "TeX": 2936,
+    "HTML": 2723,
+    "C": 866,
+    "JavaScript": 840,
+    "Vue": 620,
+    "Shell": 128,
+    "Nix": 96,
+    "TypeScript": 8,
+    "SQL": 0
+  },
+  "depots": {
+    "untypequicode/celcat-ics": {
+      "commits": 0,
+      "commits_agent_exclus": 38,
+      "langages": {}
+    },
+    "untypequicode/circus-claw-machine": {
+      "commits": 82,
+      "commits_agent_exclus": 0,
+      "langages": {}
+    },
+    "untypequicode/finding-nemo": {
+      "commits": 242,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "Python": 10066,
+        "Shell": 54,
+        "TeX": 836
+      }
+    },
+    "untypequicode/IFT-4001-projet": {
+      "commits": 60,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "Shell": 74,
+        "MiniZinc": 4568,
+        "TeX": 832,
+        "Python": 2318,
+        "Nix": 39
+      }
+    },
+    "untypequicode/Jumping-Hell": {
+      "commits": 17,
+      "commits_agent_exclus": 0,
+      "langages": {}
+    },
+    "untypequicode/latex-template": {
+      "commits": 35,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "TeX": 1268,
+        "Nix": 38
+      }
+    },
+    "untypequicode/Let-Me-Diiiiie": {
+      "commits": 9,
+      "commits_agent_exclus": 0,
+      "langages": {}
+    },
+    "untypequicode/looty": {
+      "commits": 0,
+      "commits_agent_exclus": 581,
+      "langages": {}
+    },
+    "untypequicode/loquet": {
+      "commits": 1,
+      "commits_agent_exclus": 58,
+      "langages": {}
+    },
+    "untypequicode/nixos-flakes": {
+      "commits": 0,
+      "commits_agent_exclus": 55,
+      "langages": {}
+    },
+    "untypequicode/schedule-genius": {
+      "commits": 166,
+      "commits_agent_exclus": 1,
+      "langages": {
+        "Python": 1527,
+        "C++": 12098,
+        "C": 866
+      }
+    },
+    "untypequicode/swiss-curriculum-vitae": {
+      "commits": 0,
+      "commits_agent_exclus": 37,
+      "langages": {}
+    },
+    "Les-4-fantastiques/ekoroji": {
+      "commits": 111,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "Python": 3356,
+        "HTML": 2066,
+        "CSS": 2481,
+        "SQL": 0,
+        "JavaScript": 84
+      }
+    },
+    "les-codeurs-lunaires/green-growth": {
+      "commits": 42,
+      "commits_agent_exclus": 1,
+      "langages": {
+        "HTML": 632,
+        "CSS": 549,
+        "JavaScript": 730,
+        "TypeScript": 0
+      }
+    },
+    "les-optimciens-du-web/divequest": {
+      "commits": 16,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "Vue": 249,
+        "CSS": 15,
+        "TypeScript": 8
+      }
+    },
+    "Bubble-Sorters/bublo": {
+      "commits": 46,
+      "commits_agent_exclus": 0,
+      "langages": {}
+    },
+    "Universite-de-Bordeaux/maze": {
+      "commits": 371,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "C++": 15913,
+        "Nix": 19,
+        "HTML": 25,
+        "Vue": 371,
+        "CSS": 134,
+        "JavaScript": 26
+      }
+    },
+    "Iuris-tech/LumiWood": {
+      "commits": 7,
+      "commits_agent_exclus": 0,
+      "langages": {
+        "C++": 29
+      }
+    }
+  }
+}
